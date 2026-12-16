@@ -6,6 +6,6 @@
 
 ╭━━━━━━━━━━━╮
 
-![](https://komarev.com/ghpvc/?username=Nyxiepixel&style=for-the-badge&color=C6E2F9)
-
 ╰━━ｖ━━━━━━━━╯ 
+
+![](https://komarev.com/ghpvc/?username=Nyxiepixel&style=for-the-badge&color=C6E2F9) 
