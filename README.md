@@ -8,6 +8,7 @@
 
 [[strawpage!!]](https://nixypixels.straw.page/)
 [[atabook!!]](https://nixypixels.atabook.org/)
+
 .　　. 　 ˚　.　 　　˚　　　　　*　　 　　✦　　　.　　.　　　✦　　˚ 　　　 　　˚　.　*　　. 　˚ 
 
 ![](https://komarev.com/ghpvc/?username=Nyxiepixel&style=for-the-badge&color=C6E2F9) 
